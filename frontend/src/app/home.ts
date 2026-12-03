@@ -1,0 +1,4 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+@Component({imports:[RouterLink],template:`<section class="hero"><div><small>YOUR LITTLE LEARNING SPACE</small><h1>Study smarter,<br>not harder.</h1><p>Three subjects, a few helpful notes, and a little room to grow.</p><a class="button" href="#courses">Explore subjects</a></div><div class="illustration" aria-hidden="true">✿<span>📖</span>✧</div></section><h2 id="courses">Your subjects</h2><section class="courses">@for(c of courses;track c.id){<a class="course" [routerLink]="['/course',c.id]"><span class="symbol">{{c.icon}}</span><h3>{{c.title}}</h3><p>{{c.desc}}</p><strong>Read notes →</strong></a>}</section>`})
+export class Home { courses=[{id:1,icon:'◎',title:'Computer Networks',desc:'Connections, protocols and the web.'},{id:2,icon:'▤',title:'Database',desc:'Organize and query your data.'},{id:3,icon:'⌘',title:'Java Programming',desc:'Objects, classes and clean code.'}]; }
